@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="JEN Tech Solutions · João Evangelista">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1B2C"/>
+      <stop offset="1" stop-color="#12233A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FD1A0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#3FD1A0" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#3FD1A0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+
+  <!-- faixas diagonais -->
+  <polygon points="760,0 900,0 720,300 580,300" fill="#1B2E45"/>
+  <polygon points="930,0 990,0 810,300 750,300" fill="#243D5B" opacity=".55"/>
+  <polygon points="1110,170 1200,170 1200,300 1030,300" fill="#23866B" opacity=".35"/>
+
+  <!-- trilha de dados -->
+  <polyline points="0,272 380,272 410,262 620,262 650,252 1200,252" fill="none" stroke="#3FD1A0" stroke-width="1.6" opacity=".5"/>
+  <circle r="4" fill="#3FD1A0">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M0,272 L380,272 L410,262 L620,262 L650,252 L1200,252"/>
+  </circle>
+
+  <!-- nós da arquitetura -->
+  <g font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="13" fill="#9FB0C3">
+    <g transform="translate(905,70)">
+      <rect width="120" height="34" rx="6" fill="#0E1B2C" stroke="#3FD1A0" stroke-opacity=".6"/>
+      <text x="60" y="22" text-anchor="middle">ingest</text>
+    </g>
+    <g transform="translate(1040,120)">
+      <rect width="120" height="34" rx="6" fill="#0E1B2C" stroke="#3FD1A0" stroke-opacity=".6"/>
+      <text x="60" y="22" text-anchor="middle">warehouse</text>
+    </g>
+    <g transform="translate(905,170)">
+      <rect width="120" height="34" rx="6" fill="#0E1B2C" stroke="#3FD1A0" stroke-opacity=".6"/>
+      <text x="60" y="22" text-anchor="middle">insight</text>
+    </g>
+    <path d="M1025,87 C1060,87 1080,100 1090,120" fill="none" stroke="#3FD1A0" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <path d="M1090,154 C1080,175 1060,187 1025,187" fill="none" stroke="#3FD1A0" stroke-opacity=".5" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- texto -->
+  <g font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="64" y="78" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="15" letter-spacing="3" fill="#3FD1A0">JEN TECH SOLUTIONS</text>
+    <text x="64" y="146" font-size="62" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">João <tspan fill="#3FD1A0">Evangelista</tspan></text>
+    <text x="66" y="188" font-size="22" font-weight="500" fill="#E6ECF2">Founder &amp; Owner · Consultor de Dados, BI e Engenharia de Dados</text>
+    <text x="66" y="222" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="14" fill="#9FB0C3">Power BI · Microsoft Fabric · Databricks · Apache Hop · SQL · Python · Docker</text>
+  </g>
+</svg>
