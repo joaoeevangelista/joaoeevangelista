@@ -8,7 +8,7 @@
   <a href="mailto:joaoevangelista@jentech.com.br"><img src="https://img.shields.io/badge/contato-joaoevangelista%40jentech.com.br-23866B?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail"/></a>
   <a href="https://www.linkedin.com/in/jo%C3%A3o-evangelista-8a6409392"><img src="https://img.shields.io/badge/LinkedIn-João_Evangelista-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/atendimento-remoto_em_todo_o_Brasil-1B2E45?style=flat-square" alt="Atendimento remoto em todo o Brasil"/>
-  <img src="https://img.shields.io/badge/contratação-PJ_via_JEN_Tech-1B2E45?style=flat-square" alt="Contratação PJ via JEN Tech"/>
+  <img src="https://img.shields.io/badge/BI_·_Engenharia_de_Dados_·_Automação-1B2E45?style=flat-square" alt="BI, Engenharia de Dados e Automação"/>
 </p>
 
 </div>
@@ -17,16 +17,15 @@
 
 ## Olá, eu sou o João
 
-Sou **consultor de dados e founder da JEN Tech Solutions**. Trabalho de ponta a ponta: entendo a dor do negócio, defino o indicador junto com a área, integro e modelo as fontes e entrego o painel **funcionando, documentado e governado**.
+Sou **consultor de dados, BI e engenharia de dados**. Trabalho de ponta a ponta: entendo a dor do negócio, defino o indicador junto com a área, integro e modelo as fontes e entrego o painel **funcionando, documentado e governado**.
 
-Já atuei em **ambientes corporativos de grande porte**, cuidando de governança e performance de Power BI, Microsoft Fabric e Databricks em escala, e em **projetos para o Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Pela JEN Tech, levo essa experiência para clientes públicos e privados e desenvolvo **produtos de dados próprios**.
+Já atuei em **ambientes corporativos de grande porte**, cuidando de governança e performance de Power BI, Microsoft Fabric e Databricks em escala, e em **projetos para o Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Hoje atendo clientes públicos e privados como proprietário da **JEN Tech Solutions**.
 
 <table>
 <tr>
-<td width="25%" valign="top"><sub>HOJE</sub><br/><b>Founder & Owner</b><br/><sub>JEN Tech Solutions</sub></td>
-<td width="25%" valign="top"><sub>FOCO</sub><br/><b>BI · Engenharia de Dados</b><br/><sub>Data Warehouse e governança</sub></td>
-<td width="25%" valign="top"><sub>EXPERIÊNCIA</sub><br/><b>Dados desde 2021</b><br/><sub>corporativo, Judiciário e setor público</sub></td>
-<td width="25%" valign="top"><sub>IDIOMAS</sub><br/><b>PT · EN C1 · ES B2</b><br/><sub>atendimento remoto</sub></td>
+<td width="33%" valign="top"><sub>FOCO</sub><br/><b>BI · Engenharia de Dados</b><br/><sub>Data Warehouse e governança</sub></td>
+<td width="33%" valign="top"><sub>EXPERIÊNCIA</sub><br/><b>Dados desde 2021</b><br/><sub>corporativo, Judiciário e setor público</sub></td>
+<td width="33%" valign="top"><sub>ATENDIMENTO</sub><br/><b>Remoto em todo o Brasil</b><br/><sub>alocação, projeto ou sustentação</sub></td>
 </tr>
 </table>
 
@@ -34,33 +33,10 @@ Já atuei em **ambientes corporativos de grande porte**, cuidando de governança
 
 ## Arquiteturas que eu construo
 
-```mermaid
-flowchart LR
-    subgraph S["Fontes"]
-      S1["ERPs e bancos<br/>relacionais"]
-      S2["APIs e sistemas<br/>governamentais"]
-      S3["Planilhas e<br/>dados abertos"]
-    end
-    subgraph I["Ingestão"]
-      I1["Apache Hop<br/>ETL / ELT"]
-      I2["Python · RPA"]
-      I3["PySpark<br/>Databricks"]
-    end
-    subgraph C["Camada analítica"]
-      C1["Data Lake<br/>bruto → tratado"]
-      C2["Data Warehouse<br/>modelo dimensional"]
-      C3["Modelo semântico<br/>Power BI / Fabric"]
-    end
-    subgraph D["Consumo"]
-      D1["Power BI · Qlik"]
-      D2["Metabase · Superset"]
-    end
-    S --> I --> C --> D
-    G["Governança e observabilidade<br/>RLS · padrões · documentação · Grafana"] -.-> I
-    G -.-> C
-    G -.-> D
-    style G fill:#1B2E45,stroke:#3FD1A0,color:#fff
-```
+Seus dados estão espalhados entre ERPs, planilhas, APIs e sistemas sem integração? Eu **conecto essas fontes** com pipelines automatizados e robôs de coleta, **organizo tudo numa camada analítica confiável** (Data Lake, Data Warehouse ou lakehouse) e **entrego painéis que a gestão realmente usa** no dia a dia.
+Tudo com governança desde o início: regras de negócio documentadas, controle de acesso por área e monitoramento de performance e custo.
+O resultado é um número único e confiável para cada indicador, em vez de cada área com a sua própria versão.
+E uma solução que continua funcionando e evoluindo depois da entrega, sem depender de quem a construiu.
 
 | Arquitetura | Como fica na prática | Stack principal |
 |:--|:--|:--|
@@ -88,15 +64,9 @@ flowchart LR
 
 ## Projetos selecionados
 
-| Projeto | O que foi feito | Stack |
-|:--|:--|:--|
-| **Pecuária Inteligente** <br/><sub>produto JEN Tech · com a Biviz</sub> | Plataforma de gestão bovina e de pastagens em microsserviços, com observabilidade completa. | Angular · PostgreSQL · RabbitMQ · MinIO · Prometheus · Grafana · Loki · Docker |
-| **Portal de BI do setor público** <br/><sub>liderança técnica de dados</sub> | Portal centralizado de painéis Power BI com permissões por área, sobre um Data Warehouse de obras, contratos e licitações. | Power BI · Apache Hop · SQL · Modelagem dimensional |
-| **RPA para sistemas governamentais** | Coleta automatizada de dados de sistemas sem API, alimentando os pipelines de ETL. | Python · RPA · Apache Hop · PostgreSQL |
-| **BI do Judiciário** <br/><sub>Tribunal de Justiça</sub> | Modelagem de bases processuais, pipelines e dashboards de produtividade e movimentação processual. | Apache Hop · PostgreSQL · Power BI · Qlik Sense · Docker |
-| **Governança de BI corporativo** | Padrões de publicação, RLS, atualização incremental, performance de modelos de grande volume e monitoramento de capacidade. | Power BI · Microsoft Fabric · Databricks |
-| **Inteligência eleitoral** | Dados eleitorais abertos transformados em estratégia para candidaturas, com painéis sobre um Data Lake. | Metabase · Data Lake · SQL |
-| **Analytics para distribuidora** | Painel comercial e ambiente de diagnóstico para investigar lentidão em consultas e gráficos. | Superset · PostgreSQL · Docker |
+No **agronegócio**, desenvolvi junto com a Biviz a **Pecuária Inteligente**, uma plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área e um **Data Warehouse de obras, contratos e licitações**, além de **robôs que automatizam a coleta** em sistemas governamentais.
+
+No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas. Em **ambiente corporativo**, atuei na **governança e performance** de um ecossistema de BI de grande porte. Também levei **dados eleitorais abertos** a candidaturas como inteligência estratégica e montei a **analytics comercial** de uma distribuidora do varejo.
 
 ---
 
@@ -118,7 +88,7 @@ flowchart LR
 
 | Período | Atuação |
 |:--|:--|
-| **2023 – hoje** | **Founder & Owner · JEN Tech Solutions**<br/><sub>BI, engenharia de dados, automação e produtos de dados para clientes públicos e privados. Inclui atuação em ambiente corporativo de grande porte com Power BI, Fabric e Databricks.</sub> |
+| **2023 – hoje** | **Consultor de Dados · proprietário da JEN Tech Solutions**<br/><sub>BI, engenharia de dados, automação e produtos de dados para clientes públicos e privados, incluindo ambiente corporativo de grande porte com Power BI, Fabric e Databricks.</sub> |
 | **2025 – 2026** | **Líder de Dados · KTECH (Kambô Tecnologia)**<br/><sub>Liderança técnica em projetos de BI para órgãos públicos: portal de painéis, Data Warehouse e RPA.</sub> |
 | **2023 – 2025** | **Analista de Dados · SONDA, alocado no Tribunal de Justiça**<br/><sub>Modelagem processual, ETL/ELT em Apache Hop e PostgreSQL, dashboards em Power BI e Qlik Sense.</sub> |
 | **2021 – 2023** | **Estagiário de TI · Tribunal de Justiça**<br/><sub>Suporte N2, apoio ao desenvolvimento, documentação e os primeiros dashboards institucionais.</sub> |
@@ -145,15 +115,9 @@ Docker: Administração de Containers (DCA) · 2023</sub>
 
 ---
 
-## Trabalhe comigo pela JEN Tech
+## Vamos trabalhar juntos
 
-A **JEN Tech Solutions** é a minha consultoria de dados e tecnologia. Junto com meu sócio **Denisson**, mantenho um laboratório de dados e automação de onde saem os nossos projetos e produtos.
-
-| Modelo | Indicado para |
-|:--|:--|
-| **Alocação** | Times que precisam de um especialista de dados dentro da operação. |
-| **Projeto fechado** | Escopo definido: um portal de BI, um Data Warehouse, uma migração. |
-| **Sustentação** | Ambientes em produção que precisam de evolução, monitoramento e suporte contínuo. |
+Atendo **remotamente em todo o Brasil**, em alocação, projeto fechado ou sustentação, com contratação PJ pela **JEN Tech Solutions**, empresa da qual sou proprietário.
 
 **Como eu trabalho:** ouço a dor e quem vai usar a informação → alinho regras e fontes com a área antes da ferramenta → entrego por etapas curtas, com acompanhamento direto.
 
