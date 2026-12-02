@@ -63,9 +63,9 @@ Desde o início, documento as regras de negócio, defino o acesso por área e pl
 
 ## Projetos e experiência profissional
 
-**Na JEN Tech Solutions**, desenvolvi em parceria com a Biviz a **Pecuária Inteligente**, plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. Também usei **dados eleitorais abertos** para apoiar o planejamento de candidaturas e desenvolvi a solução de **análise comercial** de uma distribuidora do varejo.
+**A JEN Tech Solutions** atuou no **setor público** com soluções de dados, visualizações em BI e automação de processos. A consultoria também desenvolveu **análises comerciais** para uma distribuidora do varejo, usou dados eleitorais abertos para apoiar o planejamento de candidaturas e criou, em parceria com a Biviz, a **Pecuária Inteligente**, plataforma para gestão bovina e de pastagens.
 
-**Na minha atuação profissional**, trabalho no **Grupo Casas Bahia** na governança, sustentação e performance do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área, um **Data Warehouse de obras, contratos e licitações** e **robôs que automatizam a coleta** em sistemas governamentais. No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas.
+No **Grupo Casas Bahia**, a atuação no Centro de Excelência de Analytics envolve governança, sustentação e melhoria de desempenho do BI corporativo, em um ambiente integrado a Databricks, Data Lake e bancos relacionais. A experiência no **setor público** inclui a liderança técnica de projetos como um portal de painéis com acesso por área, um Data Warehouse para acompanhar obras, contratos e licitações e automações para coletar dados de sistemas governamentais. No **Judiciário**, o trabalho envolveu soluções de BI para acompanhar a produtividade e a movimentação processual, usadas por magistrados e equipes administrativas.
 
 ---
 
