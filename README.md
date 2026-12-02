@@ -19,12 +19,12 @@
 
 Sou **consultor de dados, BI e engenharia de dados**. Trabalho de ponta a ponta: entendo a dor do negócio, defino o indicador junto com a área, integro e modelo as fontes e entrego o painel **funcionando, documentado e governado**.
 
-Já atuei em **ambientes corporativos de grande porte**, cuidando de governança e performance de Power BI, Microsoft Fabric e Databricks em escala, e em **projetos para o Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Hoje atendo clientes públicos e privados como proprietário da **JEN Tech Solutions**.
+Hoje atuo no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidando de governança, performance e boas práticas em Power BI, Microsoft Fabric e Databricks em escala. Antes, estruturei soluções de BI para o **Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Também sou proprietário da **JEN Tech Solutions**, por onde atendo clientes públicos e privados.
 
 <table>
 <tr>
 <td width="33%" valign="top"><sub>FOCO</sub><br/><b>BI · Engenharia de Dados</b><br/><sub>Data Warehouse e governança</sub></td>
-<td width="33%" valign="top"><sub>EXPERIÊNCIA</sub><br/><b>Dados desde 2021</b><br/><sub>corporativo, Judiciário e setor público</sub></td>
+<td width="33%" valign="top"><sub>EXPERIÊNCIA</sub><br/><b>Dados desde 2021</b><br/><sub>varejo, Judiciário e setor público</sub></td>
 <td width="33%" valign="top"><sub>ATENDIMENTO</sub><br/><b>Remoto em todo o Brasil</b><br/><sub>alocação, projeto ou sustentação</sub></td>
 </tr>
 </table>
@@ -53,7 +53,7 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 <table>
 <tr>
-<td width="25%" valign="top" align="center"><h3>🛒</h3><b>Varejo</b><br/><sub>Governança e performance de BI em grande escala, painéis comerciais e diagnóstico de lentidão.</sub></td>
+<td width="25%" valign="top" align="center"><h3>🛒</h3><b>Varejo</b><br/><sub>Governança e performance de BI em grande escala no Grupo Casas Bahia, painéis comerciais e diagnóstico de lentidão.</sub></td>
 <td width="25%" valign="top" align="center"><h3>⚖️</h3><b>Judiciário</b><br/><sub>Bases processuais, produtividade e movimentação processual para magistrados e gestão.</sub></td>
 <td width="25%" valign="top" align="center"><h3>🏛️</h3><b>Setor público</b><br/><sub>Obras, contratos, licitações, finanças, RH, frota, compras e patrimônio.</sub></td>
 <td width="25%" valign="top" align="center"><h3>🌾</h3><b>Agronegócio</b><br/><sub>Gestão bovina e de pastagens com dados na palma da mão do produtor.</sub></td>
@@ -66,7 +66,7 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 No **agronegócio**, desenvolvi junto com a Biviz a **Pecuária Inteligente**, uma plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área e um **Data Warehouse de obras, contratos e licitações**, além de **robôs que automatizam a coleta** em sistemas governamentais.
 
-No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas. Em **ambiente corporativo**, atuei na **governança e performance** de um ecossistema de BI de grande porte. Também levei **dados eleitorais abertos** a candidaturas como inteligência estratégica e montei a **analytics comercial** de uma distribuidora do varejo.
+No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas. No **Grupo Casas Bahia**, atuo na **governança, sustentação e performance** do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. Também levei **dados eleitorais abertos** a candidaturas como inteligência estratégica e montei a **analytics comercial** de uma distribuidora do varejo.
 
 ---
 
@@ -88,7 +88,8 @@ No **Judiciário**, estruturei o BI de **produtividade e movimentação processu
 
 | Período | Atuação |
 |:--|:--|
-| **2023 – hoje** | **Consultor de Dados · proprietário da JEN Tech Solutions**<br/><sub>BI, engenharia de dados, automação e produtos de dados para clientes públicos e privados, incluindo ambiente corporativo de grande porte com Power BI, Fabric e Databricks.</sub> |
+| **2025 – hoje** | **Analista Pleno de Dados e BI · Grupo Casas Bahia**<br/><sub>Centro de Excelência (CoE) de Analytics: governança, sustentação e performance de modelos semânticos de grande volume em Power BI e Microsoft Fabric, com RLS, atualização incremental e ambiente integrado a Databricks.</sub> |
+| **2023 – hoje** | **Consultor de Dados · proprietário da JEN Tech Solutions**<br/><sub>BI, engenharia de dados, automação e produtos de dados para clientes públicos e privados.</sub> |
 | **2025 – 2026** | **Líder de Dados · KTECH (Kambô Tecnologia)**<br/><sub>Liderança técnica em projetos de BI para órgãos públicos: portal de painéis, Data Warehouse e RPA.</sub> |
 | **2023 – 2025** | **Analista de Dados · SONDA, alocado no Tribunal de Justiça**<br/><sub>Modelagem processual, ETL/ELT em Apache Hop e PostgreSQL, dashboards em Power BI e Qlik Sense.</sub> |
 | **2021 – 2023** | **Estagiário de TI · Tribunal de Justiça**<br/><sub>Suporte N2, apoio ao desenvolvimento, documentação e os primeiros dashboards institucionais.</sub> |
