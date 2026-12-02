@@ -15,11 +15,11 @@
 
 <br/>
 
-## Olá, eu sou o João
+## Quem somos
 
-Sou **consultor de dados, BI e engenharia de dados**. Trabalho de ponta a ponta: entendo a dor do negócio, defino o indicador junto com a área, integro e modelo as fontes e entrego o painel **funcionando, documentado e governado**.
+Somos **consultores de dados, BI e engenharia de dados**. Trabalhamos de ponta a ponta: entendemos a dor do negócio, definimos o indicador junto com a área, integramos e modelamos as fontes e entregamos o painel **funcionando, documentado e governado**.
 
-Hoje atuo no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidando de governança, performance e boas práticas em Power BI, Microsoft Fabric e Databricks em escala. Antes, estruturei soluções de BI para o **Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Também sou proprietário da **JEN Tech Solutions**, por onde atendo clientes públicos e privados.
+Hoje atuamos no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidando de governança, performance e boas práticas em Power BI, Microsoft Fabric e Databricks em escala. Também estruturamos soluções de BI para o **Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Pela **JEN Tech Solutions**, atendemos clientes públicos e privados.
 
 <table>
 <tr>
@@ -31,9 +31,9 @@ Hoje atuo no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidan
 
 ---
 
-## Arquiteturas que eu construo
+## Arquiteturas que construímos
 
-Seus dados estão espalhados entre ERPs, planilhas, APIs e sistemas sem integração? Eu **conecto essas fontes** com pipelines automatizados e robôs de coleta, **organizo tudo numa camada analítica confiável** (Data Lake, Data Warehouse ou lakehouse) e **entrego painéis que a gestão realmente usa** no dia a dia.
+Seus dados estão espalhados entre ERPs, planilhas, APIs e sistemas sem integração? Nós **conectamos essas fontes** com pipelines automatizados e robôs de coleta, **organizamos tudo numa camada analítica confiável** (Data Lake, Data Warehouse ou lakehouse) e **entregamos painéis que a gestão realmente usa** no dia a dia.
 Tudo com governança desde o início: regras de negócio documentadas, controle de acesso por área e monitoramento de performance e custo.
 O resultado é um número único e confiável para cada indicador, em vez de cada área com a sua própria versão.
 E uma solução que continua funcionando e evoluindo depois da entrega, sem depender de quem a construiu.
@@ -49,7 +49,7 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 ---
 
-## Setores em que atuo
+## Setores em que atuamos
 
 <table>
 <tr>
@@ -64,9 +64,9 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 ## Projetos selecionados
 
-No **agronegócio**, desenvolvi junto com a Biviz a **Pecuária Inteligente**, uma plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área e um **Data Warehouse de obras, contratos e licitações**, além de **robôs que automatizam a coleta** em sistemas governamentais.
+No **agronegócio**, desenvolvemos junto com a Biviz a **Pecuária Inteligente**, uma plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. No **setor público**, lideramos um **portal centralizado de painéis** com permissões por área e um **Data Warehouse de obras, contratos e licitações**, além de **robôs que automatizam a coleta** em sistemas governamentais.
 
-No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas. No **Grupo Casas Bahia**, atuo na **governança, sustentação e performance** do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. Também levei **dados eleitorais abertos** a candidaturas como inteligência estratégica e montei a **analytics comercial** de uma distribuidora do varejo.
+No **Judiciário**, estruturamos o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas. No **Grupo Casas Bahia**, atuamos na **governança, sustentação e performance** do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. Também levamos **dados eleitorais abertos** a candidaturas como inteligência estratégica e montamos a **analytics comercial** de uma distribuidora do varejo.
 
 ---
 
@@ -118,15 +118,15 @@ Docker: Administração de Containers (DCA) · 2023</sub>
 
 ## Vamos trabalhar juntos
 
-Atendo **remotamente em todo o Brasil**, em alocação, projeto fechado ou sustentação, com contratação PJ pela **JEN Tech Solutions**, empresa da qual sou proprietário.
+Atendemos **remotamente em todo o Brasil**, em alocação, projeto fechado ou sustentação, com contratação PJ pela **JEN Tech Solutions**.
 
-**Como eu trabalho:** ouço a dor e quem vai usar a informação → alinho regras e fontes com a área antes da ferramenta → entrego por etapas curtas, com acompanhamento direto.
+**Como trabalhamos:** ouvimos a dor e quem vai usar a informação → alinhamos regras e fontes com a área antes da ferramenta → entregamos por etapas curtas, com acompanhamento direto.
 
 <div align="center">
 
 <br/>
 
-<a href="mailto:joaoevangelista@jentech.com.br"><img src="https://img.shields.io/badge/Falar_com_o_João-0E1B2C?style=for-the-badge&logo=maildotru&logoColor=3FD1A0" alt="Falar com o João"/></a>
+<a href="mailto:joaoevangelista@jentech.com.br"><img src="https://img.shields.io/badge/Fale_conosco-0E1B2C?style=for-the-badge&logo=maildotru&logoColor=3FD1A0" alt="Fale conosco"/></a>
 <a href="https://www.linkedin.com/in/jo%C3%A3o-evangelista-8a6409392"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
