@@ -17,9 +17,9 @@
 
 ## Quem somos
 
-Somos **consultores de dados, BI e engenharia de dados**. Trabalhamos de ponta a ponta: entendemos a dor do negócio, definimos o indicador junto com a área, integramos e modelamos as fontes e entregamos o painel **funcionando, documentado e governado**.
+A **JEN Tech Solutions** é uma consultoria de **dados, BI e engenharia de dados**. Trabalhamos de ponta a ponta: entendemos a dor do negócio, definimos o indicador junto com a área, integramos e modelamos as fontes e entregamos o painel **funcionando, documentado e governado**, para clientes públicos e privados.
 
-Hoje atuamos no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidando de governança, performance e boas práticas em Power BI, Microsoft Fabric e Databricks em escala. Também estruturamos soluções de BI para o **Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão. Pela **JEN Tech Solutions**, atendemos clientes públicos e privados.
+Por trás dela, estou eu, **João Evangelista**, founder e owner. Hoje atuo no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidando de governança, performance e boas práticas em Power BI, Microsoft Fabric e Databricks em escala. Antes, estruturei soluções de BI para o **Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão.
 
 <table>
 <tr>
@@ -64,9 +64,9 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 ## Projetos selecionados
 
-No **agronegócio**, desenvolvemos junto com a Biviz a **Pecuária Inteligente**, uma plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. No **setor público**, lideramos um **portal centralizado de painéis** com permissões por área e um **Data Warehouse de obras, contratos e licitações**, além de **robôs que automatizam a coleta** em sistemas governamentais.
+**Pela JEN Tech**, desenvolvemos junto com a Biviz a **Pecuária Inteligente**, plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. Também levamos **dados eleitorais abertos** a candidaturas como inteligência estratégica e montamos a **analytics comercial** de uma distribuidora do varejo.
 
-No **Judiciário**, estruturamos o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas. No **Grupo Casas Bahia**, atuamos na **governança, sustentação e performance** do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. Também levamos **dados eleitorais abertos** a candidaturas como inteligência estratégica e montamos a **analytics comercial** de uma distribuidora do varejo.
+**Na minha trajetória**, atuo no **Grupo Casas Bahia** na governança, sustentação e performance do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área, um **Data Warehouse de obras, contratos e licitações** e **robôs que automatizam a coleta** em sistemas governamentais. No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas.
 
 ---
 
