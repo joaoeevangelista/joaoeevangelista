@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="JEN Tech Solutions · João Evangelista, Founder & Owner"/>
+<img src="./assets/banner.svg" width="100%" alt="João Evangelista · Fundador da JEN Tech Solutions"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=3FD1A0&center=true&vCenter=true&width=680&lines=Da+fonte+bruta+ao+painel+que+decide.;BI+%C2%B7+Engenharia+de+Dados+%C2%B7+Automa%C3%A7%C3%A3o+%C2%B7+Produtos+de+Dados;Dados+que+funcionam%2C+se+sustentam+e+geram+valor." alt="Da fonte bruta ao painel que decide."/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=3FD1A0&center=true&vCenter=true&width=680&lines=Jo%C3%A3o+Evangelista+%C2%B7+Fundador+da+JEN+Tech+Solutions;BI+%C2%B7+Engenharia+de+Dados+%C2%B7+Automa%C3%A7%C3%A3o+%C2%B7+Produtos+de+Dados;Da+integra%C3%A7%C3%A3o+dos+dados+ao+painel+de+gest%C3%A3o" alt="João Evangelista · Fundador da JEN Tech Solutions"/></a>
 
 <p>
   <a href="mailto:joaoevangelista@jentech.com.br"><img src="https://img.shields.io/badge/contato-joaoevangelista%40jentech.com.br-23866B?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail"/></a>
@@ -15,11 +15,11 @@
 
 <br/>
 
-## Quem somos
+## João Evangelista · JEN Tech Solutions
 
-A **JEN Tech Solutions** é uma consultoria de **dados, BI e engenharia de dados**. Trabalhamos de ponta a ponta: entendemos a dor do negócio, definimos o indicador junto com a área, integramos e modelamos as fontes e entregamos o painel **funcionando, documentado e governado**, para clientes públicos e privados.
+Sou **João Evangelista**, profissional de dados e BI e fundador da **JEN Tech Solutions**. Pela JEN Tech, desenvolvo projetos de **BI, engenharia de dados e automação** para clientes públicos e privados. Trabalho desde a definição dos indicadores com a área de negócio até a integração das fontes, a modelagem e a entrega de painéis com documentação e controle de acesso.
 
-Por trás dela, estou eu, **João Evangelista**, founder e owner. Hoje atuo no **Centro de Excelência de Analytics do Grupo Casas Bahia**, cuidando de governança, performance e boas práticas em Power BI, Microsoft Fabric e Databricks em escala. Antes, estruturei soluções de BI para o **Judiciário e o setor público**, do Data Warehouse ao portal de painéis usado pela gestão.
+No **Centro de Excelência de Analytics do Grupo Casas Bahia**, atuo com governança, sustentação e performance de BI em escala, em um ambiente com Power BI, Microsoft Fabric e Databricks. Minha trajetória também inclui projetos no **Judiciário e no setor público**, com Data Warehouses, automação de coleta e portais de painéis para a gestão.
 
 <table>
 <tr>
@@ -31,12 +31,11 @@ Por trás dela, estou eu, **João Evangelista**, founder e owner. Hoje atuo no *
 
 ---
 
-## Arquiteturas que construímos
+## Soluções que desenvolvo pela JEN Tech
 
-Seus dados estão espalhados entre ERPs, planilhas, APIs e sistemas sem integração? Nós **conectamos essas fontes** com pipelines automatizados e robôs de coleta, **organizamos tudo numa camada analítica confiável** (Data Lake, Data Warehouse ou lakehouse) e **entregamos painéis que a gestão realmente usa** no dia a dia.
-Tudo com governança desde o início: regras de negócio documentadas, controle de acesso por área e monitoramento de performance e custo.
-O resultado é um número único e confiável para cada indicador, em vez de cada área com a sua própria versão.
-E uma solução que continua funcionando e evoluindo depois da entrega, sem depender de quem a construiu.
+Integro dados de ERPs, planilhas, APIs e sistemas sem integração para alimentar painéis de gestão. A arquitetura depende das fontes e das necessidades do projeto e pode incluir um Data Warehouse, um Data Lake ou um lakehouse.
+
+Desde o início, documento as regras de negócio, defino o acesso por área e planejo o monitoramento de desempenho e custo. Assim, as equipes podem usar a mesma definição dos indicadores e manter a solução depois da entrega.
 
 | Arquitetura | Como fica na prática | Stack principal |
 |:--|:--|:--|
@@ -49,7 +48,7 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 ---
 
-## Setores em que atuamos
+## Experiência por setor
 
 <table>
 <tr>
@@ -62,11 +61,11 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 
 ---
 
-## Projetos selecionados
+## Projetos e experiência profissional
 
-**Pela JEN Tech**, desenvolvemos junto com a Biviz a **Pecuária Inteligente**, plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. Também levamos **dados eleitorais abertos** a candidaturas como inteligência estratégica e montamos a **analytics comercial** de uma distribuidora do varejo.
+**Na JEN Tech Solutions**, desenvolvi em parceria com a Biviz a **Pecuária Inteligente**, plataforma que leva a gestão bovina e de pastagens para a palma da mão do produtor. Também usei **dados eleitorais abertos** para apoiar o planejamento de candidaturas e desenvolvi a solução de **análise comercial** de uma distribuidora do varejo.
 
-**Na minha trajetória**, atuo no **Grupo Casas Bahia** na governança, sustentação e performance do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área, um **Data Warehouse de obras, contratos e licitações** e **robôs que automatizam a coleta** em sistemas governamentais. No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas.
+**Na minha atuação profissional**, trabalho no **Grupo Casas Bahia** na governança, sustentação e performance do ecossistema corporativo de BI, integrado a Databricks, Data Lake e bancos relacionais. No **setor público**, liderei um **portal centralizado de painéis** com permissões por área, um **Data Warehouse de obras, contratos e licitações** e **robôs que automatizam a coleta** em sistemas governamentais. No **Judiciário**, estruturei o BI de **produtividade e movimentação processual** usado por magistrados e áreas administrativas.
 
 ---
 
@@ -88,7 +87,7 @@ E uma solução que continua funcionando e evoluindo depois da entrega, sem depe
 | Período | Atuação |
 |:--|:--|
 | **2025 – hoje** | **Analista Pleno de Dados e BI · Grupo Casas Bahia**<br/><sub>Centro de Excelência (CoE) de Analytics: governança, sustentação e performance de modelos semânticos de grande volume em Power BI e Microsoft Fabric, com RLS, atualização incremental e ambiente integrado a Databricks.</sub> |
-| **2023 – hoje** | **Consultor de Dados · proprietário da JEN Tech Solutions**<br/><sub>BI, engenharia de dados, automação e produtos de dados para clientes públicos e privados.</sub> |
+| **2023 – hoje** | **Consultor de Dados · Fundador da JEN Tech Solutions**<br/><sub>BI, engenharia de dados, automação e produtos de dados para clientes públicos e privados.</sub> |
 | **2025 – 2026** | **Líder de Dados · KTECH (Kambô Tecnologia)**<br/><sub>Liderança técnica em projetos de BI para órgãos públicos: portal de painéis, Data Warehouse e RPA.</sub> |
 | **2023 – 2025** | **Analista de Dados · SONDA, alocado no Tribunal de Justiça**<br/><sub>Modelagem processual, ETL/ELT em Apache Hop e PostgreSQL, dashboards em Power BI e Qlik Sense.</sub> |
 | **2021 – 2023** | **Estagiário de TI · Tribunal de Justiça**<br/><sub>Suporte N2, apoio ao desenvolvimento, documentação e os primeiros dashboards institucionais.</sub> |
@@ -115,17 +114,17 @@ Docker: Administração de Containers (DCA) · 2023</sub>
 
 ---
 
-## Vamos trabalhar juntos
+## Trabalhe comigo pela JEN Tech
 
-Atendemos **remotamente em todo o Brasil**, em alocação, projeto fechado ou sustentação, com contratação PJ pela **JEN Tech Solutions**.
+Atendo **remotamente em todo o Brasil**, com contratação PJ pela **JEN Tech Solutions** para projetos fechados, alocação ou sustentação.
 
-**Como trabalhamos:** ouvimos a dor e quem vai usar a informação → alinhamos regras e fontes com a área antes da ferramenta → entregamos por etapas curtas, com acompanhamento direto.
+O trabalho começa com uma conversa para entender o problema e quem vai usar a informação. Depois, alinho as fontes e as regras de negócio com a equipe e faço as entregas por etapas, com acompanhamento direto.
 
 <div align="center">
 
 <br/>
 
-<a href="mailto:joaoevangelista@jentech.com.br"><img src="https://img.shields.io/badge/Fale_conosco-0E1B2C?style=for-the-badge&logo=maildotru&logoColor=3FD1A0" alt="Fale conosco"/></a>
+<a href="mailto:joaoevangelista@jentech.com.br"><img src="https://img.shields.io/badge/Fale_comigo-0E1B2C?style=for-the-badge&logo=maildotru&logoColor=3FD1A0" alt="Fale comigo"/></a>
 <a href="https://www.linkedin.com/in/jo%C3%A3o-evangelista-8a6409392"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
