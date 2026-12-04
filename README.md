@@ -6,7 +6,7 @@
 
 <p>
   <a href="mailto:joaoevangelista@jentech.com.br"><img src="./assets/badge-email.svg" alt="E-mail"/></a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-evangelista-8a6409392"><img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o_Evangelista-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/joaoeevangelista/"><img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o_Evangelista-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/atendimento-remoto_em_todo_o_Brasil-1B2E45?style=flat-square" alt="Atendimento remoto em todo o Brasil"/>
   <img src="https://img.shields.io/badge/BI_·_Engenharia_de_Dados_·_Automação-1B2E45?style=flat-square" alt="BI, Engenharia de Dados e Automação"/>
 </p>
@@ -125,7 +125,7 @@ O trabalho começa com uma conversa para entender o problema e quem vai usar a i
 <br/>
 
 <a href="mailto:joaoevangelista@jentech.com.br"><img src="./assets/badge-fale-comigo.svg" alt="Fale comigo"/></a>
-<a href="https://www.linkedin.com/in/jo%C3%A3o-evangelista-8a6409392"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/joaoeevangelista/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
 
